@@ -1,0 +1,23 @@
+kelompok,model,metrik,nilai,keterangan,jumlah_relasi,persentase
+Ablation_Tesis,GraphSAGE Homogen (Baseline),Cold-Start ROC-AUC,0.4878,Dompet baru / burner pada 20% uji kronologis,,
+Ablation_Tesis,GraphSAGE Heterogen (Usulan),Cold-Start ROC-AUC,0.6475,Peningkatan +15.97% dibanding homogen,,
+Ablation_Tesis,GraphSAGE Homogen (Baseline),Cold-Start AP,0.6276,Average Precision dompet baru,,
+Ablation_Tesis,GraphSAGE Heterogen (Usulan),Cold-Start AP,0.6889,Peningkatan +6.13% dibanding homogen,,
+Ablation_Tesis,GraphSAGE Homogen (Baseline),Recurring ROC-AUC,0.84,Entitas berjejak pada data latih,,
+Ablation_Tesis,GraphSAGE Heterogen (Usulan),Recurring ROC-AUC,0.7659,Trade-off generalisasi ke node baru,,
+Distribusi_Uji,Heterogeneous GraphSAGE,Keterlacakan Tinggi (>= 0.85),20.39,Relasi berkeyakinan tinggi,313.0,20.39
+Distribusi_Uji,Heterogeneous GraphSAGE,Keterlacakan Sedang (0.50 - 0.84),0.13,Relasi berkeyakinan sedang,2.0,0.13
+Distribusi_Uji,Heterogeneous GraphSAGE,Cold-Start (< 0.50),79.48,Entitas baru / burner,1220.0,79.48
+Paper_Baseline_2026,GraphSAGE (Paper),Accuracy,0.8232,5-Fold CV statis (10.000 tx Ethereum),,
+Paper_Baseline_2026,GraphSAGE (Paper),Precision,0.8725,Presisi kelas anomali,,
+Paper_Baseline_2026,GraphSAGE (Paper),Recall,0.5053,Recall kelas anomali,,
+Paper_Baseline_2026,GraphSAGE (Paper),F1-Score,0.6389,Keseimbangan Precision & Recall,,
+Paper_Baseline_2026,GraphSAGE (Paper),ROC-AUC,0.8202,Terbaik di antara model GNN paper,,
+Paper_Baseline_2026,XGBoost (Paper),Accuracy,0.9441,Akurasi tinggi akibat class imbalance,,
+Paper_Baseline_2026,XGBoost (Paper),Recall,0.2766,Recall rendah akibat class imbalance,,
+Paper_Baseline_2026,XGBoost (Paper),F1-Score,0.3801,F1 rendah meski akurasi tinggi,,
+Paper_Baseline_2026,XGBoost (Paper),ROC-AUC,0.8649,Baseline tabular terbaik di paper,,
+Paper_Baseline_2026,GAT (Paper),Recall,0.0141,Majority-class collapse,,
+Paper_Baseline_2026,GAT (Paper),ROC-AUC,0.7167,Performa GNN paper (attention),,
+Paper_Baseline_2026,GCN (Paper),Recall,0.0043,Majority-class collapse,,
+Paper_Baseline_2026,GCN (Paper),ROC-AUC,0.6234,Performa GNN paper (convolutional),,
